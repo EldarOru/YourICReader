@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">YourICReader</string>
+    <string name="reader_subtitle">Баланс физической Suica · без интернета</string>
+    <string name="scan_default_title">Приложите карту</string>
+    <string name="scan_default_description">Поднесите Suica к NFC-антенне на задней стороне телефона.</string>
+    <string name="scan_processing_title">Читаем карту…</string>
+    <string name="scan_processing_description">Подержите карту у телефона, пока не появится баланс.</string>
+    <string name="scan_success_title">Баланс карты</string>
+    <string name="scan_success_description">Карта прочитана. Для нового сканирования уберите и снова приложите карту.</string>
+    <string name="scan_again">Сканировать ещё</string>
+    <string name="try_again">Попробовать ещё</string>
+    <string name="open_nfc_settings">Включить NFC</string>
+    <string name="nfc_unavailable_title">NFC недоступен</string>
+    <string name="nfc_unavailable_description">Для чтения карты нужен телефон с поддержкой NFC. История остаётся доступной.</string>
+    <string name="nfc_disabled_title">NFC выключен</string>
+    <string name="nfc_disabled_description">Включите NFC в настройках телефона и вернитесь в приложение.</string>
+    <string name="unsupported_card_title">Карта не поддерживается</string>
+    <string name="unsupported_card_description">Не удалось прочитать открытый баланс. Попробуйте физическую Suica.</string>
+    <string name="card_removed_title">Карта слишком далеко</string>
+    <string name="card_removed_description">Связь с картой прервалась. Уберите её и приложите ещё раз, не двигая до конца чтения.</string>
+    <string name="read_failed_title">Не удалось прочитать карту</string>
+    <string name="read_failed_description">Уберите карту и приложите снова. Попробуйте другое положение у NFC-антенны и уберите остальные карты.</string>
+    <string name="history_title">История сканирований</string>
+    <string name="clear_history">Очистить</string>
+    <string name="clear_history_title">Очистить историю?</string>
+    <string name="clear_history_description">Все сохранённые сканирования будут удалены с этого устройства. Восстановить историю не получится.</string>
+    <string name="clear_history_failed">Не удалось очистить историю. Попробуйте ещё раз.</string>
+    <string name="cancel">Отмена</string>
+    <string name="history_scan">Баланс при сканировании</string>
+    <string name="history_empty">Пока здесь пусто. После первого чтения появятся время сканирования и баланс.</string>
+    <string name="history_loading">Загружаем историю…</string>
+    <string name="history_unavailable">Не удалось загрузить историю. Вы по-прежнему можете проверить баланс карты.</string>
+    <string name="history_save_failed">Баланс прочитан, но сохранить его в историю не удалось.</string>
+    <string name="history_footnote">Последние 100 сканирований хранятся на устройстве. Это история проверок баланса, а не поездок.</string>
+</resources>
